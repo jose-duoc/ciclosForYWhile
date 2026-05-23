@@ -9,6 +9,7 @@ for i in range(9):
 
 #arreglo / Objeto / Sustantivo
 frutas = ["manzana","Peras","Naranjas","Kiwi","Frutillas","Mangos"]
+verduras = ["lechuga","Tomate"]
 JuanitoPerez = ["Rut","Nombre","Dirección","Celular"]
 # Recorrer arreglo 
 #print(frutas[2])
@@ -23,3 +24,4 @@ a = 5
 while(a>0):
     print(f"el valor de a es :{a}")
     a = int(input("ingrese un valor"))
+
